@@ -1,0 +1,8 @@
+# build directories
+build
+
+# IDE files
+.idea
+
+# vendor libraries
+vendor/sokol/
